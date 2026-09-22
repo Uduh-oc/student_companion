@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "423458663624",
+    "project_id": "student-companion-e831e",
+    "storage_bucket": "student-companion-e831e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:423458663624:android:c4d5a4e3f5f26ffd4349fd",
+        "android_client_info": {
+          "package_name": "com.example.student_companion"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "423458663624-grj5uuut48mr8t6nv0p13e2r8fc2o1gv.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.student_companion",
+            "certificate_hash": "e94e35ab46ff4cbd6d63f099b23b4e5f6c7c49f3"
+          }
+        },
+        {
+          "client_id": "423458663624-8m7cq0ffntva1khkvh6gl4egdja00i9n.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBDmYAedITh_LlKECCelnMJBLetznGhXMA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "423458663624-8m7cq0ffntva1khkvh6gl4egdja00i9n.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,14 @@
+flutter_launcher_icons:
+  ios: true
+  android: true
+
+  # Legacy fallback path (Fixes the error)
+  image_path: "assets/icon/ios_launcher.png"
+
+  # iOS Configuration 
+  image_path_ios: "assets/icon/ios_launcher.png"
+
+  # Android Adaptive / Dynamic Configuration
+  adaptive_icon_background: "#555555" 
+  adaptive_icon_foreground: "assets/icon/ic_launcher_foreground.png"
+  adaptive_icon_monochrome: "assets/icon/ic_launcher_monochrome.png"
