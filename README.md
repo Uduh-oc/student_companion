@@ -37,3 +37,6 @@ Built as a B.Sc. Computer Science capstone project at First Technical University
 3. Add your environment file (.env) and Firebase Android config (google-services.json under android/app/).
 4. Run the app
    flutter run
+##Project Status
+
+Completed capstone build. Planned next improvements (if expanding): UI screenshots/demo GIF, automated tests for schedule/timezone math, and signed release APK/AAB distribution.
